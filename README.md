@@ -140,12 +140,4 @@ The system displays:
 - 💡 Study recommendations are based on predefined rules.
 - 🔮 Predicted marks are estimates, not guaranteed results.
 
-## 👨‍💻 Author
 
-**Adi (ADI-1681)**
-
-🔗 GitHub: [ADI-1681](https://github.com/ADI-1681)
-
----
-
-⭐ If you find this project interesting, consider giving it a star!
